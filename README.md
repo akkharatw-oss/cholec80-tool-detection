@@ -4,7 +4,7 @@ A convolutional classifier that reads a single frame of laparoscopic
 cholecystectomy and reports which of seven instruments are in view. Trained on
 Cholec80, evaluated on four operations the model has never seen.
 
-**Result:** macro F1 of `___` across four held-out operations. The
+**Result:** macro F1 of `0.661` across four held-out operations. The
 per-instrument numbers and the failure analysis are below, and the failures are
 the interesting part.
 
