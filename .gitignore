@@ -1,0 +1,7 @@
+data/
+analysis/
+*.pt
+*.npy
+*.zip
+__pycache__/
+.DS_Store
